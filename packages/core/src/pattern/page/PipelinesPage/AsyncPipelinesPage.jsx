@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { defaultProps, propTypes } from './PipelinesPage.prop'
+import { propTypes } from './PipelinesPage.prop'
 
 const LazyPipelinesPage = lazy(() => import('./PipelinesPage'))
 
@@ -10,7 +10,5 @@ export function AsyncPipelinesPage() {
     </Suspense>
   )
 }
-
-AsyncPipelinesPage.defaultProps = defaultProps
 
 AsyncPipelinesPage.propTypes = propTypes
