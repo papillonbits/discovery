@@ -1,7 +1,7 @@
 import { getLocaleDateTimeString } from '@papillonbits/library/date'
 import { primer } from '@papillonbits/components'
 import { Navigator } from '../../molecule/Navigator'
-import { defaultProps, propTypes } from './PipelinesTemplate.prop'
+import { propTypes } from './PipelinesTemplate.prop'
 import { usePipelinesState } from './PipelinesTemplate.hook'
 import styles from './PipelinesTemplate.scss'
 
@@ -734,7 +734,5 @@ export function PipelinesTemplate() {
     </div>
   )
 }
-
-PipelinesTemplate.defaultProps = defaultProps
 
 PipelinesTemplate.propTypes = propTypes
