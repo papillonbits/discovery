@@ -1,11 +1,9 @@
 import { FilesTemplate } from '../../template/FilesTemplate'
-import { defaultProps, propTypes } from './FilesPage.prop'
+import { propTypes } from './FilesPage.prop'
 
 export function FilesPage() {
   return <FilesTemplate />
 }
-
-FilesPage.defaultProps = defaultProps
 
 FilesPage.propTypes = propTypes
 
