@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { defaultProps, propTypes } from './FilesPage.prop'
+import { propTypes } from './FilesPage.prop'
 
 const LazyFilesPage = lazy(() => import('./FilesPage'))
 
@@ -10,7 +10,5 @@ export function AsyncFilesPage() {
     </Suspense>
   )
 }
-
-AsyncFilesPage.defaultProps = defaultProps
 
 AsyncFilesPage.propTypes = propTypes
