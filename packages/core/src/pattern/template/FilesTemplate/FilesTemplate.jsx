@@ -1,6 +1,6 @@
 import { primer } from '@papillonbits/components'
 import { Navigator } from '../../molecule/Navigator'
-import { defaultProps, propTypes } from './FilesTemplate.prop'
+import { propTypes } from './FilesTemplate.prop'
 import { useFilesState } from './FilesTemplate.hook'
 import styles from './FilesTemplate.scss'
 
@@ -190,7 +190,5 @@ export function FilesTemplate() {
     </div>
   )
 }
-
-FilesTemplate.defaultProps = defaultProps
 
 FilesTemplate.propTypes = propTypes
