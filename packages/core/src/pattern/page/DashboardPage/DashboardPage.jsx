@@ -1,11 +1,9 @@
 import { DashboardTemplate } from '../../template/DashboardTemplate'
-import { defaultProps, propTypes } from './DashboardPage.prop'
+import { propTypes } from './DashboardPage.prop'
 
 export function DashboardPage() {
   return <DashboardTemplate />
 }
-
-DashboardPage.defaultProps = defaultProps
 
 DashboardPage.propTypes = propTypes
 
