@@ -1,6 +1,6 @@
 import { primer } from '@papillonbits/components'
 import { Navigator } from '../../molecule/Navigator'
-import { defaultProps, propTypes } from './DashboardTemplate.prop'
+import { propTypes } from './DashboardTemplate.prop'
 import { useDashboardState } from './DashboardTemplate.hook'
 import styles from './DashboardTemplate.scss'
 
@@ -32,7 +32,5 @@ export function DashboardTemplate() {
     </div>
   )
 }
-
-DashboardTemplate.defaultProps = defaultProps
 
 DashboardTemplate.propTypes = propTypes
