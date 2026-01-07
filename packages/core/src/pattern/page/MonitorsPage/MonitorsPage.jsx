@@ -1,11 +1,9 @@
 import { MonitorsTemplate } from '../../template/MonitorsTemplate'
-import { defaultProps, propTypes } from './MonitorsPage.prop'
+import { propTypes } from './MonitorsPage.prop'
 
 export function MonitorsPage() {
   return <MonitorsTemplate />
 }
-
-MonitorsPage.defaultProps = defaultProps
 
 MonitorsPage.propTypes = propTypes
 
