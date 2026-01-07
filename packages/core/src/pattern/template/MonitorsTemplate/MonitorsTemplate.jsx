@@ -1,6 +1,6 @@
 import { primer } from '@papillonbits/components'
 import { Navigator } from '../../molecule/Navigator'
-import { defaultProps, propTypes } from './MonitorsTemplate.prop'
+import { propTypes } from './MonitorsTemplate.prop'
 import { useMonitorsState } from './MonitorsTemplate.hook'
 import styles from './MonitorsTemplate.scss'
 
@@ -32,7 +32,5 @@ export function MonitorsTemplate() {
     </div>
   )
 }
-
-MonitorsTemplate.defaultProps = defaultProps
 
 MonitorsTemplate.propTypes = propTypes
