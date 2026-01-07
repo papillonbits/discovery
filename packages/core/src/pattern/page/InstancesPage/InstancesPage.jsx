@@ -1,11 +1,9 @@
 import { InstancesTemplate } from '../../template/InstancesTemplate'
-import { defaultProps, propTypes } from './InstancesPage.prop'
+import { propTypes } from './InstancesPage.prop'
 
 export function InstancesPage() {
   return <InstancesTemplate />
 }
-
-InstancesPage.defaultProps = defaultProps
 
 InstancesPage.propTypes = propTypes
 
