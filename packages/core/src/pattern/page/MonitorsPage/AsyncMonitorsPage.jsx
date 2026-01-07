@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { defaultProps, propTypes } from './MonitorsPage.prop'
+import { propTypes } from './MonitorsPage.prop'
 
 const LazyMonitorsPage = lazy(() => import('./MonitorsPage'))
 
@@ -10,7 +10,5 @@ export function AsyncMonitorsPage() {
     </Suspense>
   )
 }
-
-AsyncMonitorsPage.defaultProps = defaultProps
 
 AsyncMonitorsPage.propTypes = propTypes
