@@ -1,7 +1,7 @@
 import { getLocaleDateTimeString } from '@papillonbits/library/date'
 import { primer } from '@papillonbits/components'
 import { Navigator } from '../../molecule/Navigator'
-import { defaultProps, propTypes } from './CredentialsTemplate.prop'
+import { propTypes } from './CredentialsTemplate.prop'
 import { useCredentialsState } from './CredentialsTemplate.hook'
 import styles from './CredentialsTemplate.scss'
 
@@ -456,7 +456,5 @@ export function CredentialsTemplate() {
     </div>
   )
 }
-
-CredentialsTemplate.defaultProps = defaultProps
 
 CredentialsTemplate.propTypes = propTypes
