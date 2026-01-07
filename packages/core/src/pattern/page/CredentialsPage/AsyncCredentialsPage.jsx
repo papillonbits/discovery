@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { defaultProps, propTypes } from './CredentialsPage.prop'
+import { propTypes } from './CredentialsPage.prop'
 
 const LazyCredentialsPage = lazy(() => import('./CredentialsPage'))
 
@@ -10,7 +10,5 @@ export function AsyncCredentialsPage() {
     </Suspense>
   )
 }
-
-AsyncCredentialsPage.defaultProps = defaultProps
 
 AsyncCredentialsPage.propTypes = propTypes
