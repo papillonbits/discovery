@@ -1,7 +1,7 @@
 import { getLocaleDateTimeString } from '@papillonbits/library/date'
 import { primer } from '@papillonbits/components'
 import { Navigator } from '../../molecule/Navigator'
-import { defaultProps, propTypes } from './InstancesTemplate.prop'
+import { propTypes } from './InstancesTemplate.prop'
 import { useInstancesState } from './InstancesTemplate.hook'
 import styles from './InstancesTemplate.scss'
 
@@ -154,7 +154,5 @@ export function InstancesTemplate() {
     </div>
   )
 }
-
-InstancesTemplate.defaultProps = defaultProps
 
 InstancesTemplate.propTypes = propTypes
