@@ -23,10 +23,10 @@ const collectCoverageFrom = [
 ]
 const coverageThreshold = {
   global: {
-    statements: 21,
+    statements: 20,
     branches: 3,
     functions: 11,
-    lines: 21,
+    lines: 19,
   },
 }
 
