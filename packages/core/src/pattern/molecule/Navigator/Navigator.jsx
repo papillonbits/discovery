@@ -1,5 +1,5 @@
 import { primer } from '@papillonbits/components'
-import { defaultProps, propTypes } from './Navigator.prop'
+import { propTypes } from './Navigator.prop'
 import { useNavigatorState } from './Navigator.hook'
 import styles from './Navigator.scss'
 
@@ -41,7 +41,5 @@ export function Navigator({ heading }) {
     </div>
   )
 }
-
-Navigator.defaultProps = defaultProps
 
 Navigator.propTypes = propTypes
