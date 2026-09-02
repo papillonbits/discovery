@@ -1,49 +1,41 @@
 /* eslint-disable import/no-dynamic-require, global-require */
 const mockRequireDashboardPage = () => {
-  const dashboardPagePath = '../../pattern/page/DashboardPage'
-  jest.mock(dashboardPagePath, () => 'DashboardPage')
-  return require(dashboardPagePath)
+  jest.mock('../../pattern/page/DashboardPage', () => 'DashboardPage')
+  return require('../../pattern/page/DashboardPage')
 }
 
 const mockRequireInstancesPage = () => {
-  const instancesPagePath = '../../pattern/page/InstancesPage'
-  jest.mock(instancesPagePath, () => 'InstancesPage')
-  return require(instancesPagePath)
+  jest.mock('../../pattern/page/InstancesPage', () => 'InstancesPage')
+  return require('../../pattern/page/InstancesPage')
 }
 
 const mockRequireFilesPage = () => {
-  const filesPagePath = '../../pattern/page/FilesPage'
-  jest.mock(filesPagePath, () => 'FilesPage')
-  return require(filesPagePath)
+  jest.mock('../../pattern/page/FilesPage', () => 'FilesPage')
+  return require('../../pattern/page/FilesPage')
 }
 
 const mockRequireCredentialsPage = () => {
-  const credentialsPagePath = '../../pattern/page/CredentialsPage'
-  jest.mock(credentialsPagePath, () => 'CredentialsPage')
-  return require(credentialsPagePath)
+  jest.mock('../../pattern/page/CredentialsPage', () => 'CredentialsPage')
+  return require('../../pattern/page/CredentialsPage')
 }
 
 const mockRequirePipelinesPage = () => {
-  const pipelinesPagePath = '../../pattern/page/PipelinesPage'
-  jest.mock(pipelinesPagePath, () => 'PipelinesPage')
-  return require(pipelinesPagePath)
+  jest.mock('../../pattern/page/PipelinesPage', () => 'PipelinesPage')
+  return require('../../pattern/page/PipelinesPage')
 }
 
 const mockRequireMonitorsPage = () => {
-  const monitorsPagePath = '../../pattern/page/MonitorsPage'
-  jest.mock(monitorsPagePath, () => 'MonitorsPage')
-  return require(monitorsPagePath)
+  jest.mock('../../pattern/page/MonitorsPage', () => 'MonitorsPage')
+  return require('../../pattern/page/MonitorsPage')
 }
 
 const mockRequireNotFoundPage = () => {
-  const notFoundPagePath = '../../pattern/page/NotFoundPage'
-  jest.mock(notFoundPagePath, () => 'NotFoundPage')
-  return require(notFoundPagePath)
+  jest.mock('../../pattern/page/NotFoundPage', () => 'NotFoundPage')
+  return require('../../pattern/page/NotFoundPage')
 }
 
 const mockRequirePath = () => {
-  const pathPath = '../path'
-  jest.mock(pathPath, () => ({
+  jest.mock('../path', () => ({
     appRootPath: 'fantastic-app-root-path',
     dashboardPagePath: 'fantastic-dashboard-page-path',
     instancesPagePath: 'fantastic-instances-page-path',
@@ -53,7 +45,7 @@ const mockRequirePath = () => {
     monitorsPagePath: 'fantastic-monitors-page-path',
     notFoundPagePath: 'fantastic-not-found-page-path',
   }))
-  return require(pathPath)
+  return require('../path')
 }
 
 describe('index', () => {
